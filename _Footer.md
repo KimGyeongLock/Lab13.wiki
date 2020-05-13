@@ -1,1 +1,0 @@
-# [개발일정](https://github.com/KimGyeongLock/Lab13/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A0%95)
